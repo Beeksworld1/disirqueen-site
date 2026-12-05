@@ -40,6 +40,13 @@
     .tale-still { display: block; width: 100%; height: auto; border: 1px solid rgba(230,185,93,.48); }
     .tale-player audio { display: block; width: 100%; margin-top: .7rem; }
     .tale-status { margin: .5rem 0 0; font: .85rem/1.4 Arial, sans-serif; }
+    .badge-progression { max-width: 76rem; margin: 0 auto; padding: 1.5rem 1rem 2rem; }
+    .badge-progression h2 { margin: 0 0 1rem; color: var(--pale-gold); font-size: 1.4rem; text-align: center; }
+    .badge-progression img { display: block; width: 100%; height: auto; }
+    @media (max-width: 640px) {
+      .badge-progression-scroll { overflow-x: auto; }
+      .badge-progression img { min-width: 630px; }
+    }
   </style>
 </head>
 <body>
@@ -61,6 +68,13 @@
       </div>
     </section>
   </main>
+  <section class="badge-progression" id="champion-badges" aria-labelledby="champion-badges-title">
+    <h2 id="champion-badges-title">Hall of Champions Badge Progression</h2>
+    <div class="badge-progression-scroll" tabindex="0" role="region" aria-labelledby="champion-badges-title">
+      <img src="assets/hoc-approved-badge-progression.png" width="1500" height="405" loading="lazy"
+        alt="Gold medallion progression: 10 wins Stag, 25 wins Raven, 50 wins Bear, 75 wins Serpent, 100 wins Wolf.">
+    </div>
+  </section>
   <script>
     const taleButton = document.getElementById('tale-button');
     const talePlayer = document.getElementById('tale-player');
